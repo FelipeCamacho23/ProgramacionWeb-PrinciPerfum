@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Principerfum - Tienda de Perfumes</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <script src="js/main.js" defer></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            
+            <a href="index.html" class="header-logo">
+                <img src="img/placeholder-logo.jpg" alt="Logo de Principerfum">
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="quienes-somos.html">Quiénes Somos</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="https://wa.me/TUNUMERODEWHATSAPP" class="whatsapp-icon" aria-label="Contactar por WhatsApp">
+                    <img src="img/whatsapp-icon.svg" alt="WhatsApp">
+                </a>
+                
+                <button id="mobile-menu-button" class="mobile-menu-button" aria-label="Abrir menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav id="mobile-menu" class="mobile-menu">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="quienes-somos.html">Quiénes Somos</a>
+    </nav>
+
+
+    <main>
+
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <h1>La Esencia del Lujo, a tu Alcance.</h1>
+                <p>Descubre nuestra exclusiva selección de fragancias inspiradas en los aromas más icónicos del mundo.</p>
+                <a href="catalogo.html" class="btn btn-accent">Explorar Catálogo</a>
+            </div>
+        </section>
+
+        <section id="featured-products" class="section section-bg">
+            <div class="container">
+                <div class="text-center">
+                    <h2>Nuestra Colección Destacada</h2>
+                    <div class="filter-tabs" id="featured-tabs">
+                        <button class="active" data-category="femenino">Para Ella</button>
+                        <button data-category="masculino">Para Él</button>
+                        <button data-category="unisex">Unisex</button>
+                    </div>
+                </div>
+
+                <div class="product-grid" id="featured-grid">
+                    <p class="loading-message">Cargando productos...</p>
+                </div>
+
+            </div>
+        </section>
+
+        </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-column">
+                <img src="img/placeholder-logo.jpg" alt="Logo de Principerfum en blanco">
+                <p>La esencia del lujo, a tu alcance.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Enlaces</h4>
+                <nav>
+                    <a href="index.html">Inicio</a>
+                    <a href="catalogo.html">Catálogo</a>
+                    <a href="quienes-somos.html">Quiénes Somos</a>
+                </nav>
+            </div>
+            <div class="footer-column">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">© 2025 Principerfum. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
